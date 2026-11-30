@@ -1,6 +1,6 @@
-# Social drafts — Three Quick Questions with Jérôme, Founder of Serica (publish Thu 2026-11-26)
+# Social drafts — Meet Jérôme, Founder of Serica (publish Thu 2026-11-26)
 
-Blog link: https://brandonsbrands17.com/blog/three-quick-questions-with-jerome-founder-of-serica
+Blog link: https://brandonsbrands17.com/blog/meet-jerome-founder-of-serica
 
 Serica's Instagram handle could not be confirmed from a page opened during research (it may be @sericawatches — please check before posting), so the caption uses the #sericawatches hashtag instead of tagging a handle.
 
@@ -30,11 +30,11 @@ Title: 3 Quick Questions with the Founder of Serica
 
 Description:
 Jérôme Burgert, co-founder of the Paris watch brand Serica, answers three quick questions.
-Full story: https://brandonsbrands17.com/blog/three-quick-questions-with-jerome-founder-of-serica
+Full story: https://brandonsbrands17.com/blog/meet-jerome-founder-of-serica
 
 ## Facebook
 
-I asked Jérôme Burgert, co-founder and designer of the Paris watch brand Serica, three quick questions. Before Serica, he helped run the French watch blog Les Rhabilleurs; now he designs Swiss-made chronometers with no logo on the dial. Here's the full story: https://brandonsbrands17.com/blog/three-quick-questions-with-jerome-founder-of-serica
+I asked Jérôme Burgert, co-founder and designer of the Paris watch brand Serica, three quick questions. Before Serica, he helped run the French watch blog Les Rhabilleurs; now he designs Swiss-made chronometers with no logo on the dial. Here's the full story: https://brandonsbrands17.com/blog/meet-jerome-founder-of-serica
 
 ## Reel idea
 
