@@ -58,6 +58,30 @@ export const keywordPlan: KeywordWeek[] = [
     topic: "Shopping pre-owned this holiday season: how to buy a pre-owned watch safely (seller reputation, box and papers, service history, condition, returns)",
     link: "/learn/buying-pre-owned-watches-safely",
   },
+  {
+    weekOf: "2026-12-07",
+    keyword: "watch gift ideas",
+    topic: "Watch gift ideas by personality: what to give the diver fan, the dress-watch fan, the traveler and the first-time watch wearer, and how to find out their size quietly",
+    link: "/learn/buying-a-watch-as-a-gift",
+  },
+  {
+    weekOf: "2026-12-14",
+    keyword: "last minute watch gifts",
+    topic: "Last-minute watch gifts that still arrive in time: checking shipping cutoffs, buying in person at a local jeweler or authorized dealer, in-store pickup, and the printed-photo-in-a-card trick",
+    link: "/learn/buying-a-watch-as-a-gift",
+  },
+  {
+    weekOf: "2026-12-21",
+    keyword: "gifts for watch lovers",
+    topic: "Stocking stuffers for watch lovers who already have a collection: a new strap (and how to find their lug width), a spring bar tool, a watch roll or box, a winder, or tickets to a watch fair",
+    link: "/learn/watch-straps-and-bracelets-explained",
+  },
+  {
+    weekOf: "2026-12-28",
+    keyword: "how to set an automatic watch",
+    topic: "Got a new watch for the holidays? How to set and wind an automatic, set the date safely, get the bracelet sized, keep the box and papers, and add it to your free collection tracker",
+    link: "/learn/how-to-set-and-wind-your-watch",
+  },
 ];
 
 // The plan entry for the week containing this date, if any.

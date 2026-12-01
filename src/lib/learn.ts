@@ -900,9 +900,9 @@ export const learnGuides: LearnGuide[] = [
     title: "Watch Gift Ideas: How to Buy a Watch as a Holiday Gift",
     category: "Buying Guides",
     description:
-      "Watch gift ideas for the holidays at every budget, and how to choose a watch someone will love: their style and size, safe choices, engraving, and timing your order.",
-    minutes: 5,
-    updated: "2026-11-01",
+      "Watch gift ideas for the holidays at every budget, last-minute watch gifts, and gifts for watch lovers who already have a collection: style and size, safe choices, engraving, and timing your order.",
+    minutes: 7,
+    updated: "2026-12-01",
     sections: [
       {
         heading: "Find out their style quietly",
@@ -946,6 +946,32 @@ export const learnGuides: LearnGuide[] = [
           "Check the return or exchange window, and include a gift receipt so the size or color can be swapped. If you're buying pre-owned, read our guide to buying a pre-owned watch safely first.",
         ],
       },
+      {
+        heading: "Last-minute watch gifts",
+        paragraphs: [
+          "Running out of time is fine. A watch is one of the easier gifts to sort out late, as long as you check how it will reach you before you buy.",
+        ],
+        bullets: [
+          "Check each retailer's holiday shipping cutoff before you order, and pay for faster shipping if it's close",
+          "Buy in person: a local jeweler or authorized dealer lets you see the watch, size the bracelet and walk out with it the same day",
+          "Look for in-store pickup at shops that offer it, so an online order is ready the same week",
+          "If it can't arrive in time, wrap a printed photo of the watch with a note saying it's on the way",
+          "Skip engraving for now; you can add it after the holidays",
+        ],
+      },
+      {
+        heading: "Gifts for watch lovers who already have a watch",
+        paragraphs: [
+          "If the person on your list already owns watches they love, an accessory can be just as welcome, and it's easier to get right.",
+        ],
+        bullets: [
+          "A new strap: check their watch's lug width (usually 18 to 22 mm) and pick leather, rubber or a NATO in a color they'd like (see Watch straps and bracelets explained)",
+          "A quick-release strap set or a simple spring bar tool, so they can swap straps in a minute",
+          "A watch roll or travel case for trips, or a watch box with a few slots for a growing collection",
+          "A watch winder for someone with several automatics (not required, but handy)",
+          "A ticket to a watch fair or a local meetup, so they can see new watches in person (see our Events page)",
+        ],
+      },
     ],
     related: [
       { label: "Best watches under $200, $500, $1,000 and $5,000", href: "/learn/best-watches-by-budget" },
@@ -954,6 +980,8 @@ export const learnGuides: LearnGuide[] = [
       { label: "How to buy your first luxury watch", href: "/learn/buying-your-first-luxury-watch" },
       { label: "How to buy a pre-owned watch safely", href: "/learn/buying-pre-owned-watches-safely" },
       { label: "How to choose the right watch size", href: "/learn/choosing-the-right-watch-size" },
+      { label: "Watch straps and bracelets explained", href: "/learn/watch-straps-and-bracelets-explained" },
+      { label: "Upcoming watch events", href: "/events" },
     ],
   },
   {
@@ -1048,9 +1076,9 @@ export const learnGuides: LearnGuide[] = [
     slug: "how-to-set-and-wind-your-watch",
     title: "How to Set and Wind Your Watch",
     category: "How Watches Work",
-    description: "Setting the time and date safely, winding a mechanical watch, using a screw-down crown, and getting an automatic started.",
-    minutes: 4,
-    updated: "2026-10-09",
+    description: "How to set an automatic watch: setting the time and date safely, winding a mechanical watch, using a screw-down crown, and what to do first with a new watch.",
+    minutes: 5,
+    updated: "2026-12-01",
     sections: [
       {
         heading: "Know your crown positions",
@@ -1080,10 +1108,23 @@ export const learnGuides: LearnGuide[] = [
         ],
         paragraphs: [],
       },
+      {
+        heading: "Just unwrapped a new watch? Do this first",
+        bullets: [
+          "Peel off any protective film on the caseback, clasp and crystal (some watches have it hidden on the bracelet too)",
+          "Get the bracelet sized: the shop you bought it from will usually do it, or any watch repair shop can remove links in a few minutes",
+          "Wind and set it using the steps above, setting the date with the hands around 6 o'clock",
+          "Keep the box, papers and receipt together, since they matter for warranty service and resale",
+          "Register the warranty if the brand asks you to",
+          "Add it to your free collection on Brandon's Brands to keep track of it, and post a wrist shot in Wrist Check",
+        ],
+        paragraphs: [],
+      },
     ],
     related: [
       { label: "Mechanical vs automatic vs quartz", href: "/learn/mechanical-automatic-quartz-explained" },
       { label: "How to care for your watch", href: "/learn/how-to-care-for-your-watch" },
+      { label: "Track your watches for free", href: "/watch-value-tracker" },
     ],
   },
   {
