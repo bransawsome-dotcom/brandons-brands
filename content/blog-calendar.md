@@ -13,7 +13,7 @@ After the PR is merged, change the status to `published`. Add new rows at the bo
 | 2026-11-12 | Collector story | Introducing The Watch Collective of NJ and how to join | TWC NJ reel | planned |
 | 2026-11-19 | Guide | Holiday gift guide: great watches at every budget | New | drafted (PR #9) |
 | 2026-11-26 | Founder interview | Three quick questions with Jerome, founder of Serica | Serica Q&A reel (3,625 views) | drafted (PR #12) |
-| 2026-12-03 | First look | H. Moser Off-Grid: what makes it different | Moser reel | planned |
+| 2026-12-03 | First look | H. Moser Off-Grid: what makes it different | Moser reel | drafted |
 | 2026-12-10 | Guide | Watch terms every new collector should know (GMT, chronograph, flyback, microbrand) | New | planned |
 | 2026-12-17 | Collector story | Founders Fest: the award night | Founders Fest reel | planned |
 | 2026-12-24 | Collector story | Road trip to Lancaster, PA | Lancaster post | planned |
