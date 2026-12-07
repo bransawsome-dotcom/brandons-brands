@@ -18,6 +18,29 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "h-moser-off-grid-first-look",
+    title: "H. Moser Off-Grid: What Makes It Different",
+    date: "2026-12-07",
+    category: "First look",
+    excerpt:
+      "The H. Moser Off-Grid is a $4,900 digital watch from a brand known for mechanical fumé dials. Here's what it does, what it skips, and who it's for.",
+    body: [
+      "H. Moser & Cie. is the Swiss brand I think of for gorgeous fumé dials and serious mechanical watchmaking, so when it released a digital watch called the Off-Grid in September 2026, I had to film a reel. In this post you'll get what the Off-Grid is, what makes it different from a smartwatch, the specs and price, and what reviewers made of the price.",
+      "## A Moser you charge instead of wind",
+      "The Off-Grid is a hybrid. There's a small analog dial with hours and minutes at 12 o'clock, and a digital display at 6 o'clock, set into a dial that's partly open so you can see the electronics underneath. Inside is the Calibre D10, developed with the Swiss smartwatch maker Sequent. Fratello reports it has 186 components and an accuracy of ±0.3 seconds per day. The battery is rechargeable and sits under a closed case back.",
+      "Moser says it picked the name as 'a deliberate departure from the established approach, leaving the well-trodden paths behind' (quoted by aBlogtoWatch).",
+      "## What it does, and what it skips",
+      "The features read like a collector's wish list: a perpetual calendar, a moon phase programmed for the next 100 years, sunrise and sunset times, a second time zone you set by choosing a country, a split-seconds chronograph to 1/100th of a second, a timer and a vibrating alarm. The fun one is Off-Grid mode, a travel button that brings up a quick country selector and a dictionary of 10 words, like 'hello' and 'thank you', in 21 languages.",
+      "What it skips is the point. There are no notifications and no health or fitness tracking. It has Bluetooth and works with iPhone and Android, but SJX says the app is only meant for rare jobs like setting a time zone with an unusual half-hour offset, and the watch keeps working without it. As aBlogtoWatch put it, there are 'no notifications, no inbound messages from someone else.'",
+      "## Specs and the two versions",
+      "The steel case is 42.6mm wide and 14.4mm thick, with Moser's cushion-shaped, lugless Streamliner look, a domed sapphire crystal and 120 meters of water resistance. Fratello lists battery life at about 12 months showing only the time, 6 months with the second time zone and some alarm use, and about 3 months if you also use the chronograph. There are two references, each limited to 1,000 pieces: blue PVD steel with a black fumé dial on a white rubber strap (6DI0-1202), and black PVD steel with a deep red fumé dial on a black rubber strap (6DI0-1205).",
+      "## Price, and is it worth it?",
+      "The Off-Grid is $4,900 in the US (CHF 3,900 in Switzerland). Gear Patrol called it Moser's most affordable watch by far, saying the next-cheapest costs about $15,000. Reviewers were split on the value. SJX pointed out that Citizen and Seiko make high-end quartz watches with GPS and solar charging for about half the price, and called the closed case back 'unavoidably disappointing.' Gear Patrol's writer, on the other hand, called it the coolest ana-digi watch he'd ever seen.",
+      "One heads-up: Moser sold it for a short window, with the public sale running September 24 to October 5, 2026, so if you want one now, check Moser's site and trusted dealers first.",
+      "Watch my Off-Grid reel on Instagram at @brandonsbrands17. Brands who want to be featured can reach me at collab@brandonsbrands17.com.",
+    ],
+  },
+  {
     slug: "meet-jerome-founder-of-serica",
     title: "Meet Jérôme, Founder of Serica",
     date: "2026-11-26",
