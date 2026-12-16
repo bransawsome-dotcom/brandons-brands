@@ -25,7 +25,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "FounderFest 2026 put seven independent watch brands and their founders in one New York studio. Here's what happened, plus all seven watches and prices.",
     body: [
-      "What happens when you put seven independent watch brands, their founders and a live jazz band in one New York studio? You get FounderFest, the first watch festival from the Australian watch site Time+Tide. In this post you'll get what it is, what happened at the New York weekend, and the seven watches made for it, with prices.",
+      "What happens when you put seven independent watch brands, their founders and a live jazz band in one New York studio? You get FounderFest, the first watch festival from the watch site Time+Tide. In this post you'll get what it is, what happened at the New York weekend, and the seven watches made for it, with prices.",
       "[BRANDON: tell the story of the award night in 3 or 4 sentences. What was the award, who gave it, who won, and what was the moment like?]",
       "## What FounderFest is",
       "FounderFest ran on September 19 and 20, 2026, at Time+Tide's Watch Discovery Studios in New York, London and Melbourne. The idea is simple: the people who make the watches talk to the people who wear them. Tickets were $20 in New York, so it was a pretty easy yes for anyone curious about independent brands.",
@@ -42,7 +42,7 @@ export const blogPosts: BlogPost[] = [
       "Baltic Heures du Monde Horizon Line ($1,795): a 37mm world timer with the brand's first forged-carbon dial.",
       "echo/neutra Rivanera Piccolo Rosa d'Epoca ($1,995): a tiny 26mm-wide titanium dress watch with rose accents and an automatic movement.",
       "Furlan Marri Songlines ($2,750): a 39mm automatic with a chocolate-brown lacquer dial that shifts to bronze.",
-      "Awake Sơn Mài Frosted Leaf Ultraviolet ($3,650): a 38mm watch with black and violet Vietnamese lacquer applied by hand over silver leaf.",
+      "Awake Sơn Mài Frosted Leaf Ultraviolet ($3,650): a 38mm watch with black and violet Sơn Mài lacquer applied by hand over silver leaf.",
       "[BRANDON: which of the seven would you take home, and why?]",
       "## Can you still get one?",
       "There was a 24-hour online sale on September 22. After that, Time+Tide says the watches are sold only through its studios in New York, London and Melbourne. The New York studio is at 460 Broome Street, 2nd floor. Check with them before you go, because I can't promise every piece is still available.",
