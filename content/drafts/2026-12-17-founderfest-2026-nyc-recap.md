@@ -1,4 +1,4 @@
-# Social drafts — FounderFest 2026: Inside Time+Tide's NYC Watch Weekend (publish Thu 2026-12-17)
+# Social drafts — FounderFest 2026: Inside Time+Tide's NYC Watch Weekend (published 2026-12-22)
 
 Blog link: https://brandonsbrands17.com/blog/founderfest-2026-nyc-recap
 
@@ -9,11 +9,9 @@ Check before posting: the calendar calls this "Founders Fest: the award night", 
 7 independent watch brands. 1 New York studio. The founders were right there.
 
 FounderFest 2026: founder talks, live jazz and seven watches made just for the event.
-[BRANDON: one line about the award night: what was it for, and who won?]
+Which of the seven would you pick?
 
 Full story on the blog — link in bio.
-
-[BRANDON: tag Time+Tide and the winner's Instagram handles]
 
 #watchfam #watchcollector #watchesofinstagram #founderfest #timeandtide #microbrandwatches #independentwatches #nycwatches
 
@@ -44,5 +42,5 @@ The Founders Fest reel already exists (it's what this post is built from). If yo
 1. (0–2s) Wide shot of the room — text: "7 watch founders. One room in NYC."
 2. (2–7s) A founder talking or on stage — text: "Meet the people who make the watches."
 3. (7–13s) Quick cuts of dials or wrist shots — text: "7 special editions, $800 to $3,650."
-4. (13–19s) The award moment — text: [BRANDON: who won what]
+4. (13–19s) Best moments from the night — text: "Founders, music, watches."
 5. (19–24s) Brandon to camera — text: "Which one would you pick? Full story on the blog, link in bio."
