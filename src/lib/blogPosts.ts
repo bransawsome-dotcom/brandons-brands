@@ -18,6 +18,35 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "road-trip-to-lancaster-pa",
+    title: "Road Trip to Lancaster, PA: Where Hamilton Watches Were Born",
+    date: "2026-12-24",
+    category: "Collector story",
+    excerpt:
+      "Lancaster, PA is where Hamilton watches were born. Here's my road trip there, the history behind it, and the watch museum nearby.",
+    body: [
+      "Is a road trip to Lancaster, Pennsylvania worth it for a watch collector? If you love American watch history, I think so. Lancaster is where the Hamilton Watch Company started in 1892, and one of the biggest timepiece collections in North America is a short drive away. In this post you'll get my trip, the history behind it, and what you need to know if you want to go. [BRANDON: one or two lines on why you made the trip and who came with you]",
+      "## Why Lancaster matters",
+      "Watches were being made in Lancaster before Hamilton even existed. The National Watch and Clock Museum says that in 1874 the Adams & Perry Watch Manufacturing Co. built a factory in Lancaster just for making watches. A few companies came and went in that same building, and in 1892 the Hamilton Watch Co. was formed when Keystone Watch Co. merged with Aurora Watch Co. from Illinois.",
+      "Why Hamilton? According to Wikipedia, the company was named after Andrew Hamilton, a Scottish-born lawyer who laid out Lancaster and originally owned the land where the factory stood.",
+      "## The watches that came out of that factory",
+      "Hamilton made its name on the railroads. Its Broadway Limited pocket watch was sold as the 'Watch of Railroad Accuracy', and in 1920 the US government picked Hamilton's 992 pocket watch as the timekeeper for American-built railroads in France.",
+      "During World War II, Hamilton stopped making watches for regular customers. The brand says it made over one million timepieces between 1942 and 1945, including wristwatches and marine chronometers for the military.",
+      "Then came the one I think is coolest. In 1957, Hamilton released the Ventura, which the brand calls the world's first electric watch. It was designed by Richard Arbib, and four years later Elvis Presley wore one in the movie Blue Hawaii. You can still buy a Ventura from Hamilton today.",
+      "Hamilton didn't stay in Lancaster forever. Wikipedia says the company ended American manufacturing in 1969, when it closed the Lancaster factory and moved production to Switzerland. Today Hamilton is part of the Swatch Group, based in Bienne.",
+      "## What I saw",
+      "[BRANDON: describe the trip in your own words. Did you see the old Hamilton factory building and its clock tower? What was it like standing there? Any watches you wore for the trip?]",
+      "[BRANDON: anything else from the Lancaster post: food, shops, people you met, a favorite photo]",
+      "## The National Watch and Clock Museum",
+      "In nearby Columbia, PA, is the National Watch and Clock Museum, run by the National Association of Watch and Clock Collectors. It says it has the largest collection of timepieces in North America, more than 13,000 from around the world, including a German table clock from about 1570. The museum says it also has pieces from the Lancaster Hamilton factory and working period factory machinery.",
+      "[BRANDON: did you visit the museum? If yes, what was your favorite piece? If not, cut this section or keep it as a tip for readers.]",
+      "## If you want to go",
+      "The museum is at 514 Poplar Street in Columbia. Adult admission is $15, kids 6 to 17 are $9, and kids under 6 get in free. Hours change with the seasons and it's closed on some holidays, including Christmas, so call ahead at 717-684-8261 or check the museum's website before you drive out.",
+      "[BRANDON: your tip for collectors making the trip]",
+      "Watch my Lancaster post on Instagram at @brandonsbrands17. Brands and collectors who want to connect can reach me at collab@brandonsbrands17.com.",
+    ],
+  },
+  {
     slug: "founderfest-2026-nyc-recap",
     title: "FounderFest 2026: Inside Time+Tide's NYC Watch Weekend",
     date: "2026-12-22",
