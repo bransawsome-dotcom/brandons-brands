@@ -16,6 +16,6 @@ After the PR is merged, change the status to `published`. Add new rows at the bo
 | 2026-12-07 | First look | H. Moser Off-Grid: what makes it different | Moser reel | published |
 | 2026-12-10 | Guide | Watch terms every new collector should know (GMT, chronograph, flyback, microbrand) | New | published |
 | 2026-12-22 | Collector story | Founders Fest: the award night | Founders Fest reel | published |
-| 2026-12-24 | Collector story | Road trip to Lancaster, PA | Lancaster post | drafted |
+| 2026-12-24 | Collector story | Road trip to Lancaster, PA | Lancaster post | drafted (PR #16) |
 | 2026-12-31 | Guide | Brandon's watches of the year, 2026 | Year of posts | planned |
 | 2026-10-19 | Event recap | Windup Watch Fair NYC 2026: The Recap | Windup reels | published |
