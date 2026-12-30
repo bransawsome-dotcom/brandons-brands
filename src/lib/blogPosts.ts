@@ -18,6 +18,35 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "brandons-watches-of-the-year-2026",
+    title: "Brandon's Watches of the Year 2026: Tudor, Kurono, Moser, Serica and echo/neutra",
+    date: "2026-12-31",
+    category: "Guide",
+    excerpt:
+      "Five watches that defined my 2026, from the Tudor Black Bay 58 Burgundy to the H. Moser Off-Grid, with specs, prices and my pick of the year.",
+    body: [
+      "2026 was the year this blog started, and it was a big year of watches for me. I filmed reels, went to Windup and FounderFest, road-tripped to Lancaster and talked to founders I really admire. In this post you'll get the five watches that stuck with me most, what makes each one special, what they cost, and my pick for watch of the year.",
+      "[BRANDON: one or two lines on what 2026 meant to you as a collector — a favorite moment, or how The Watch Collective of NJ grew this year]",
+      "## Tudor Black Bay 58 Burgundy",
+      "This is the watch from my very first review, and it set the tone for the year. It's a 39mm steel diver with 200 meters of water resistance, a 65-hour power reserve and METAS Master Chronometer certification. Bucherer's US site lists it at $5,350 on the five-link steel bracelet with Tudor's T-fit clasp. The all-burgundy look comes from a 1990s Submariner prototype that never made production. More in my [Black Bay 58 Burgundy review](/blog/tudor-black-bay-58-burgundy-review).",
+      "[BRANDON: why it made your list — how it wears, or a moment with it this year]",
+      "## Kurono Tokyo 2026 Anniversary Malachite",
+      "The most beautiful dial I held all year. Kurono, the brand from Hajime Asaoka, cut the center from natural malachite and ringed it with a hand-mixed rokusho green pigment. Kurono says only 2 out of 10 malachite dials make the final selection. It's a 37mm steel dress watch, 7mm thick before the box crystal, with a Miyota 90S5 automatic. It sold for $1,850 before VAT and duties in two order windows on May 28, 2026, and Kurono says it won't be repeated. Here's [my unboxing](/blog/kurono-tokyo-malachite-anniversary-unboxing).",
+      "[BRANDON: what it felt like to open this one on camera]",
+      "## H. Moser Off-Grid",
+      "The surprise of the year. Moser, a brand famous for fumé dials and serious mechanical watches, made a digital watch. The Off-Grid runs on the Calibre D10, built with Sequent, and packs a perpetual calendar, a second time zone, a split-seconds chronograph and a travel dictionary in 21 languages, but no notifications. The case is 42.6mm with 120 meters of water resistance, and each of the two colors was limited to 1,000 pieces. It was $4,900, which Gear Patrol said makes it far more affordable than anything else Moser sells. See [my Off-Grid post](/blog/h-moser-off-grid-first-look).",
+      "[BRANDON: is a digital Moser a yes or a no for you?]",
+      "## Serica Ref. 7505 Sunburst",
+      "My favorite FounderFest watch on paper. Time+Tide says the two-tone brown and black enamel dial was inspired by the classic sunburst finish on vintage guitars. It's a compact 35mm steel field watch, 9.6mm thick, with 200 meters of water resistance and a chronometer-certified Soprod M100 automatic. It was US$1,625, sold at FounderFest and online for 24 hours, and then only in Time+Tide's studios. Meet the brand in [my Serica post](/blog/meet-jerome-founder-of-serica).",
+      "## echo/neutra Rivanera Piccolo Rosa d'Epoca",
+      "The smallest watch on my list. Nicola's FounderFest edition is a 26mm-wide, 6.9mm-thin titanium dress watch with a grey grained dial and antique-rose details, and Monochrome lists it at 1,495 euros before VAT. Small watches had a big year, and this one shows why. More in [my FounderFest recap](/blog/founderfest-2026-nyc-recap).",
+      "## My watch of the year",
+      "[BRANDON: your pick for watch of the year, and why in two or three sentences]",
+      "Prices and availability change fast, and several of these were limited releases, so check the brand or an authorized dealer before you buy.",
+      "What was your watch of the year? Tell me in the comments on my year-end reel on Instagram at @brandonsbrands17. Brands and collectors who want to be part of 2027 can reach me at collab@brandonsbrands17.com.",
+    ],
+  },
+  {
     slug: "road-trip-to-lancaster-pa",
     title: "Road Trip to Lancaster, PA: Where Hamilton Watches Were Born",
     date: "2026-12-23",
