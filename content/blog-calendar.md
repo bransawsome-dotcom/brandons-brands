@@ -17,5 +17,5 @@ After the PR is merged, change the status to `published`. Add new rows at the bo
 | 2026-12-10 | Guide | Watch terms every new collector should know (GMT, chronograph, flyback, microbrand) | New | published |
 | 2026-12-22 | Collector story | Founders Fest: the award night | Founders Fest reel | published |
 | 2026-12-24 | Collector story | Road trip to Lancaster, PA | Lancaster post | published |
-| 2026-12-31 | Guide | Brandon's watches of the year, 2026 | Year of posts | drafted |
+| 2026-12-31 | Guide | Brandon's watches of the year, 2026 | Year of posts | drafted (PR #17) |
 | 2026-10-19 | Event recap | Windup Watch Fair NYC 2026: The Recap | Windup reels | published |
