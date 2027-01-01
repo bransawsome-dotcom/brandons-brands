@@ -8,9 +8,9 @@ import { SITE_URL } from "@/lib/site";
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: "Upcoming Watch Fairs & Microbrand Events | Brandon's Brands",
+  title: "Watch Fairs & Events 2027: Microbrand Shows and Meetups | Brandon's Brands",
   description:
-    "Upcoming microbrand watch fairs, watch shows and collector meetups in New York, New Jersey and around the world, with dates, venues and links to each event's own site.",
+    "Upcoming watch fairs, microbrand watch shows and collector meetups in 2027, in New York, New Jersey and around the world, with dates, venues and links to each event's own site.",
   alternates: { canonical: "/events" },
 };
 
@@ -42,6 +42,10 @@ export default async function EventsPage() {
           their own organizers, not by Brandon&apos;s Brands: get tickets and RSVP on each event&apos;s own site. Going? Tell other collectors in the{" "}
           <Link href="/forum?subject=clubs" className="text-gold hover:text-gold-bright">
             Watch Clubs & Meetups forum
+          </Link>
+          . Following the big spring launches? Read the{" "}
+          <Link href="/learn/watches-and-wonders-2027" className="text-gold hover:text-gold-bright">
+            Watches and Wonders 2027 guide
           </Link>
           .
         </p>

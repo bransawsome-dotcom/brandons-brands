@@ -82,6 +82,30 @@ export const keywordPlan: KeywordWeek[] = [
     topic: "Got a new watch for the holidays? How to set and wind an automatic, set the date safely, get the bracelet sized, keep the box and papers, and add it to your free collection tracker",
     link: "/learn/how-to-set-and-wind-your-watch",
   },
+  {
+    weekOf: "2027-01-04",
+    keyword: "how to start a watch collection",
+    topic: "New year, new collection: how to start a watch collection (or give yours a direction) with simple goals for 2027, the three-watch collection, saving for one great piece, and tracking what you own",
+    link: "/learn/how-to-start-a-watch-collection",
+  },
+  {
+    weekOf: "2027-01-11",
+    keyword: "how to care for your watch",
+    topic: "Caring for a new watch: everyday habits that keep it looking good (water resistance, magnets, knocks), cleaning a bracelet, storage, and when a mechanical watch needs servicing",
+    link: "/learn/how-to-care-for-your-watch",
+  },
+  {
+    weekOf: "2027-01-18",
+    keyword: "watches and wonders 2027",
+    topic: "Watches and Wonders 2027 (April 5–11, Geneva): what the fair is, the public weekend April 9–11, the brands joining for the first time, and how to follow the new releases from home",
+    link: "/learn/watches-and-wonders-2027",
+  },
+  {
+    weekOf: "2027-01-25",
+    keyword: "best watch brands",
+    topic: "The best watch brands at every price, including the microbrands big lists skip: how to find a brand that fits your budget and style",
+    link: "/learn/best-watches-by-budget",
+  },
 ];
 
 // The plan entry for the week containing this date, if any.

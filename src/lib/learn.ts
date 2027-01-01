@@ -1259,10 +1259,23 @@ export const learnGuides: LearnGuide[] = [
     slug: "how-to-start-a-watch-collection",
     title: "How to Start a Watch Collection",
     category: "Collecting & Community",
-    description: "Building a watch collection with purpose: the three-watch collection, setting goals, buying slowly and keeping track of what you own.",
-    minutes: 5,
-    updated: "2026-10-09",
+    description: "How to start a watch collection with purpose: the three-watch collection, setting new-year collecting goals, buying slowly and keeping track of what you own.",
+    minutes: 6,
+    updated: "2027-01-01",
     sections: [
+      {
+        heading: "Starting a watch collection in the new year",
+        paragraphs: [
+          "January is a great time to start a watch collection, or to give the one you have a fresh direction. Maybe you unwrapped your first good watch over the holidays, or you've been wearing the same one for years and want a second. A few simple goals make the next year of collecting more fun and less impulsive.",
+        ],
+        bullets: [
+          "Write down what's missing: a daily beater, a dress watch, something for travel or the water",
+          "Pick one or two watches to save up for instead of many small buys",
+          "Add your current watches to a free collection tracker so you know exactly what you own",
+          "Put the watches you want on a wishlist, then give each one a few weeks before buying",
+          "Mark the big events on your calendar: Watches and Wonders in April and the Windup watch fairs bring waves of new releases to try on and talk about",
+        ],
+      },
       {
         heading: "Start with a theme or a need",
         paragraphs: [
@@ -1297,6 +1310,7 @@ export const learnGuides: LearnGuide[] = [
     ],
     related: [
       { label: "Best watches under $500, $1,000 and $5,000", href: "/learn/best-watches-by-budget" },
+      { label: "Start your free collection tracker", href: "/watch-value-tracker" },
       { label: "Browse public collections", href: "/collectors" },
     ],
   },
@@ -1341,6 +1355,63 @@ export const learnGuides: LearnGuide[] = [
     related: [
       { label: "Watch Clubs & Meetups in the forum", href: "/forum?subject=clubs" },
       { label: "Virtual Events in the forum", href: "/forum?subject=clubs/virtual-events" },
+      { label: "Watches and Wonders 2027: dates and how to follow it", href: "/learn/watches-and-wonders-2027" },
+      { label: "Upcoming watch events", href: "/events" },
+    ],
+  },
+  {
+    slug: "watches-and-wonders-2027",
+    title: "Watches and Wonders 2027: Dates, Public Days and How to Follow It",
+    category: "Collecting & Community",
+    description: "Watches and Wonders Geneva 2027 runs April 5–11, with a three-day public weekend. What the fair is, what's new this year, and how to follow the new releases from home.",
+    minutes: 4,
+    updated: "2027-01-01",
+    sections: [
+      {
+        heading: "What is Watches and Wonders?",
+        paragraphs: [
+          "Watches and Wonders Geneva is the watch world's biggest annual fair. Each spring, dozens of major brands and independent makers gather in Geneva to unveil their new watches, so the week sets the tone for the releases collectors talk about for the rest of the year.",
+          "The organizers counted 65 exhibiting brands and nearly 60,000 unique visitors at the 2026 edition.",
+        ],
+      },
+      {
+        heading: "Watches and Wonders 2027 dates",
+        paragraphs: [
+          "The 2027 fair runs for a full week, Monday to Sunday, from April 5 to 11, 2027, in Geneva. It opens with professional days for retailers and press, then finishes with a three-day public weekend from Friday, April 9 to Sunday, April 11, when watch fans can visit too.",
+          "The main show is at Palexpo, and the In The City program, which is open to everyone, brings events into the center of Geneva during the same week. Ticket details hadn't been published in the organizers' announcement, so check watchesandwonders.com for the latest (dates checked January 2027).",
+        ],
+      },
+      {
+        heading: "What's new for 2027",
+        paragraphs: [
+          "The organizers announced that Breitling, Gallet and Universal Genève will show together for the first time, and that the Italian brand Damiani will join the fair for the first time too. They'll be alongside the big names that launch new models at the fair every year.",
+        ],
+      },
+      {
+        heading: "How to follow Watches and Wonders from home",
+        paragraphs: ["Most collectors follow the fair online, and it's half the fun:"],
+        bullets: [
+          "Follow Brandon on social media for new-release reactions and favorites from the week",
+          "Watch the brands' own livestreams and launch videos, which usually go up the day a watch is unveiled",
+          "Join the conversation in the Brandon's Brands forum and share which new releases you'd wear",
+          "Add the watches you fall for to your wishlist so you can keep an eye on them when they reach stores",
+        ],
+      },
+      {
+        heading: "Planning a trip to Geneva?",
+        bullets: [
+          "Aim for the public weekend, Friday April 9 to Sunday April 11, and book travel and hotels early because the city fills up",
+          "Check the In The City program for free events around Geneva that week",
+          "Bring a notebook or use your phone to save references of the watches you try on",
+          "Can't make it to Switzerland? The Events page lists watch fairs and meetups closer to home",
+        ],
+        paragraphs: [],
+      },
+    ],
+    related: [
+      { label: "Upcoming watch events", href: "/events" },
+      { label: "Watch shows, meetups and clubs", href: "/learn/watch-shows-meetups-and-clubs" },
+      { label: "Your wishlist", href: "/wishlist" },
     ],
   },
   {
